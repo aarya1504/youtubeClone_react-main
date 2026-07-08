@@ -1,0 +1,28 @@
+
+.main{
+    border: solid black;
+    background-color: black;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    color: rgb(249, 240, 240);
+    overflow-y: scroll;
+
+    display: flex;
+}
+
+.article{
+    height: 400px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.article div img{
+    width:380px;
+    height:250px;
+    border-radius:20px;
+    object-fit:cover;
+}
